@@ -1,0 +1,1 @@
+Jogo do "Dinossauro", mas você controla com a câmera, ao apontar o dedo indicador para cima ele pula e ao levantar o polegar ele abaixa
